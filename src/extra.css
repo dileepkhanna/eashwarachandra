@@ -1,0 +1,13 @@
+/* Additions for the React build */
+.pd>div{min-width:0}
+.field input[type=date]+label{top:7px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.aside .form{gap:12px}
+.hdr .nav a.active,.hdr .nav a[aria-current="page"]{color:var(--gold)!important}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.prose ul{list-style:disc}
+.prose li a{display:inline-flex;gap:6px;align-items:center}
+.gal.fixed{columns:4}
+@media(max-width:860px){.gal.fixed{columns:2}}
+.sec .tabs{max-width:100%;overflow-x:auto;scrollbar-width:none}
+.sec .tabs::-webkit-scrollbar{display:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}
